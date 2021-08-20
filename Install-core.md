@@ -7,3 +7,6 @@ Cloning:
 
 * git clone https://github.com/manpreet-sfdc/Covid19VaccineNotification.git
 *  cd Covid19VaccineNotification
+
+# # Deploying:
+sfdx force:source:deploy -p force-app
