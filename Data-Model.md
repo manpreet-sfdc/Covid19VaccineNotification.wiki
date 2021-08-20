@@ -15,6 +15,6 @@ Below are the fields implemented in above two objects-
 
 
 
- |Field| Description   | Field Type| |Object |
-| ------------- |:-------------:| -----:|
+ || Description   | Field Type| |Object |
+| ------------- |:-------------:| -----:| -----:|
 | Name |Field which holds Name value of Individual| Individual__c|
