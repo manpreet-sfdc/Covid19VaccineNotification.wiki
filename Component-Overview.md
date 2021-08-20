@@ -2,7 +2,7 @@ In this library, the naming conventions are camelCase for Lightning Web Componen
 Below is a high level overview of the top level components in the repo:
 
 
-| Tables        | Are           | Cool  |
+| Component Name| Description   | Component Type|
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
