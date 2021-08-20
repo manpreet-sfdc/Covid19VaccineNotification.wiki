@@ -11,7 +11,9 @@ Below are the fields implemented in above two objects-
  |Field| Description| Field Type| Object  |
 | ------------- |:-------------:| -----:|  -----:|
 |Name  | Field which holds Name value of Individual|Text |Individual__c|
-| [Vaccination_Center__c](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/main/default/objects/Vaccination_Center__c/Vaccination_Center__c.object-meta.xml)   | Object which holds Vaccination Center data in salesforce |Object|
+|Name  | Field which holds Name value of Individual|Text |Individual__c|
+|Name  | Field which holds Name value of Individual|Text |Individual__c|
+
 
 
 
