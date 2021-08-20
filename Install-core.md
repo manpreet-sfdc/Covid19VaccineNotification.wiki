@@ -3,5 +3,5 @@ This repo is in sfdx format, so the cloning down and using force:source:push (to
 
 Cloning:
 
-git clone https://github.com/manpreet-sfdc/Covid19VaccineNotification.git
-cd Covid19VaccineNotification
+> git clone https://github.com/manpreet-sfdc/Covid19VaccineNotification.git
+> cd Covid19VaccineNotification
