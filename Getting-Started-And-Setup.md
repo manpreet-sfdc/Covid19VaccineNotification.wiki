@@ -1,0 +1,1 @@
+After cloning the git repository , follow below process 
