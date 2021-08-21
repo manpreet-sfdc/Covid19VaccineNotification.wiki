@@ -8,5 +8,4 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
 
 `IndividualDataBatch batch=  new IndividualDataBatch();`
 
-***
 `database.executebatch(batch);`
