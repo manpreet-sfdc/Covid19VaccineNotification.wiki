@@ -1,4 +1,4 @@
-In this library, the naming conventions are camelCase for Lightning Web Components, Apex Class.
+In this library, the naming conventions are camelCase for Lightning Web Components.
 Below is a high level overview of the top level components in the repo:
 
 
