@@ -20,7 +20,9 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
      New Lightning App and fill in the details and click Save. 
   d. Under Navigation Items, add the above created tab in step 3b and click save.
 
-4. After the successful creation of the app or tab ,go to app launcher and search for the newly created app or tab. The data table will look somewhat like this.
+4. After the successful creation of the app or tab ,go to app launcher and search for the newly created app or tab. The data table will looks as below
+   which has individual's data shown with the higher age at the top. 
+
 ![dataTable](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/dataTable.JPG)
 
 5. Data Table has four Row Actions as - 
