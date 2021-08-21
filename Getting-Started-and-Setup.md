@@ -9,11 +9,11 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
 2.  In order to load the individual's data in Individual__c object, we  need schedule the batch class as per the frequency(daily, weekly or monthly). 
       We can either run it from developer console with below command or can write scheduler class.
 
-`IndividualDataBatch batch=  new IndividualDataBatch();`
+    `IndividualDataBatch batch=  new IndividualDataBatch();`
 
-`Database.executebatch(batch);`
+     `Database.executebatch(batch);`
 
-3. Upon the data load, create a tab for the newly created LWC component.
+3.  Upon the data load, create a tab for the newly created LWC component.
   a. Search for tabs in setup , click new tab under Lightning Components.
   b. Click on New, fill in the details and select the component named 'showIndividualDataTable'.
   c. Also if needed we can create separate app as well and add above created tab over there. For this go to setup and search App Manager and click on 
@@ -30,10 +30,15 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
  a. View - This action redirects to record detail page in a subtab and user can view the record details. It's a standard action.
  b. Edit -  This action helps in editing the record. It opens up the modal window as record details page. It's a standard action.
  c. Find Vaccination Center -  This action finds up the nearest vaccination center for the individual based upon the logic written in apex and 
-    populates the Nearest vaccine center column for the individual dynamically and notifies the user with toast message. Refer to the screenshot below![Nearest-VaccinationCenter](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/datatable-Vaccination%20centerActions.png)
+    populates the Nearest vaccine center column for the individual dynamically and notifies the user with toast message. Refer to the screenshot below! 
+    [Nearest-VaccinationCenter](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/datatable- 
+    Vaccination%20centerActions.png)
     
-  d. Send Notification -  This action sends email notification to the individual. It marks the notification sent columns as true when the email is sent as well as the user is notified with Toast Message. For this action, the email must be populated over Individual's record. Refer to the screenshot below for reference - 
+  d. Send Notification -  This action sends email notification to the individual. It marks the notification sent columns as true when the email is sent 
+     as well as the user is notified with Toast Message. For this action, the email must be populated over Individual's record. Refer to the screenshot 
+     below for reference - 
 
 ![dataTable-Send-Notifcation](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/datatable-SendNotificaiton-Actions.png)
-6.This automates the process builder and trigger an email and it captures the nearest vaccination center over the email template. Refer to the screenshot below-
-![Email Notification](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/Email-Template.JPG)
+6. This automates the process builder and trigger an email and it captures the nearest vaccination center over the email template. Refer to the 
+    screenshot below-
+      ![Email Notification](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/Email-Template.JPG)
