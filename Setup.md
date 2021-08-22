@@ -1,7 +1,7 @@
 After cloning the git repository ,Following setup has to be done in Salesforce--
 
 1.  Login to Salesforce, Go to setup and search static resource
-  a. Upload the file to the newly created static resource(in this [people.txt](https://github.com/manpreet-   
+  a. Upload the file to the newly created static resource (in this [people.txt](https://github.com/manpreet-   
      sfdc/Covid19VaccineNotification/blob/master/force-app/main/default/staticresources/People.txt)) and mark cache control as public.
 
   b. Update the custom label Named - [Covid19Data](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force- 
