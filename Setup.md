@@ -7,8 +7,8 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
     b. Update the custom label Named - [Covid19Data](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/main/default/labels/CustomLabels.labels-meta.xml) with the name of static resource.
 
 2.  In order to load the individual's data in Individual__c object, we  need schedule the batch class as per the frequency(daily, weekly or monthly). 
-      We can either run it from developer console with below command or can write scheduler class.
-
+      We can either run it from developer console with below command or can write scheduler class. Also, vaccination center data is stored under    
+      Vaccination_Center__c object.
     `IndividualDataBatch batch=  new IndividualDataBatch();`
 
      `Database.executebatch(batch);`
