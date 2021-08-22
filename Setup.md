@@ -33,8 +33,7 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
 	 
 	 c. Find Vaccination Center -  This action finds up the nearest vaccination center for the individual based upon the logic written in apex and 
 		populates the Nearest vaccine center column for the individual dynamically and notifies the user with toast message. Refer to the screenshot below! 
-		[Nearest-VaccinationCenter](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/datatable- 
-		Vaccination%20centerActions.png)
+		[Nearest-VaccinationCenter](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/datatable-Vaccination%20centerActions.png)
     
   d. Send Notification -  This action sends email notification to the individual. It marks the notification sent columns as true when the email is sent 
      as well as the user is notified with Toast Message. For this action, the email must be populated over Individual's record. Refer to the screenshot 
