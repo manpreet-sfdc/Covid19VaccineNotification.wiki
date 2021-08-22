@@ -38,7 +38,6 @@ After cloning the git repository ,Following setup has to be done in Salesforce--
   d. Send Notification -  This action sends email notification to the individual. It marks the notification sent columns as true when the email is sent 
      as well as the user is notified with Toast Message. For this action, the email must be populated over Individual's record. Refer to the screenshot 
      below for reference - 
-
     ![dataTable-Send-Notifcation](https://github.com/manpreet-sfdc/Covid19VaccineNotification/blob/master/force-app/manifest/screenshots/datatable-SendNotificaiton-Actions.png)
 6.   This automates the process builder and trigger an email and it captures the nearest vaccination center over the email template. Refer to the 
       screenshot below-
